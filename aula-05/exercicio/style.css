@@ -1,0 +1,32 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100%;
+}
+
+.container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 1%;
+}
+
+header{
+    height: 15%;
+    width: 99.5%;
+    border-bottom: 3px green solid;
+    font-size:large;
+    padding: 0.5%;
+}
+#logo{
+    font-weight: 1000;
+}
+.ifba{
+    color: green;
+}
+.navigator{
+}
