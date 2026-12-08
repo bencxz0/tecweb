@@ -1,0 +1,134 @@
+[
+  {
+    "nome": "Thor",
+    "tipo": "Cachorro",
+    "raca": "Vira-lata",
+    "idade": "3 anos",
+    "porte": "grande",
+    "descricao": "Brincalhão e ótimo com crianças.",
+    "status": "Disponível",
+    "vacinado": true,
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Mongrel_1.jpg?width=500"
+  },
+  {
+    "nome": "Mel",
+    "tipo": "Cachorro",
+    "raca": "Caramelo",
+    "idade": "2 anos",
+    "porte": "médio",
+    "descricao": "Carinhosa, adora passear.",
+    "status": "Disponível",
+    "vacinado": true,
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Serena_REFON.jpg?width=500"
+  },
+  {
+    "nome": "Bidu",
+    "tipo": "Cachorro",
+    "raca": "Beagle",
+    "idade": "6 anos",
+    "porte": "médio",
+    "descricao": "Calmo, ideal para apartamento.",
+    "status": "Adotado",
+    "vacinado": true,
+    "foto": "https://upload.wikimedia.org/wikipedia/commons/5/55/Beagle_600.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original"
+  },
+  {
+    "nome": "Pipoca",
+    "tipo": "Cachorro",
+    "raca": "Poodle",
+    "idade": "1 ano",
+    "porte": "pequeno",
+    "descricao": "Filhote cheia de energia.",
+    "status": "Disponível",
+    "vacinado": false,
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Toy_Poodle_wearing_clothes_in_Tokyo.jpg?width=500"
+  },
+  {
+    "nome": "Rex",
+    "tipo": "Cachorro",
+    "raca": "Pastor-alemão",
+    "idade": "8 anos",
+    "porte": "grande",
+    "descricao": "Idoso tranquilo, precisa de quintal.",
+    "status": "Disponível",
+    "vacinado": true,
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/German_Shepherd_-_DSC_0346_(10096362833).jpg?width=500"
+  },
+  {
+    "nome": "Paçoca",
+    "tipo": "Cachorro",
+    "raca": "Vira-lata",
+    "idade": "4 anos",
+    "porte": "pequeno",
+    "descricao": "Esperto e muito companheiro.",
+    "status": "Disponível",
+    "vacinado": true,
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/01-Kundel_mixed_breed_dog.jpg?width=500"
+  },
+  {
+    "nome": "Luna",
+    "tipo": "Gato",
+    "raca": "Siamês",
+    "idade": "2 anos",
+    "porte": "pequeno",
+    "descricao": "Curiosa e falante.",
+    "status": "Disponível",
+    "vacinado": true,
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Siamese_cat,_female.jpg?width=500"
+  },
+  {
+    "nome": "Frajola",
+    "tipo": "Gato",
+    "raca": "Sem raça definida",
+    "idade": "5 anos",
+    "porte": "pequeno",
+    "descricao": "Dorminhoco profissional.",
+    "status": "Adotado",
+    "vacinado": true,
+    "foto": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Photograph_of_Socks_the_Cat_-_DPLA_-_8e79cef8c53759b0385c95d83a4581a1.jpg/960px-Photograph_of_Socks_the_Cat_-_DPLA_-_8e79cef8c53759b0385c95d83a4581a1.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail?width=500"
+  },
+  {
+    "nome": "Nina",
+    "tipo": "Gato",
+    "raca": "Persa",
+    "idade": "7 anos",
+    "porte": "pequeno",
+    "descricao": "Tranquila, gosta de colo.",
+    "status": "Disponível",
+    "vacinado": true,
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Persialainen.jpg?width=500"
+  },
+  {
+    "nome": "Tigrão",
+    "tipo": "Gato",
+    "raca": "Sem raça definida",
+    "idade": "1 ano",
+    "porte": "pequeno",
+    "descricao": "Filhote arteiro, se dá bem com cães.",
+    "status": "Disponível",
+    "vacinado": false,
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Golden_tabby_and_white_kitten_n01.jpg?width=500"
+  },
+  {
+    "nome": "Floquinho",
+    "tipo": "Coelho",
+    "raca": "Mini Lop",
+    "idade": "1 ano",
+    "porte": "pequeno",
+    "descricao": "Dócil, come muita cenoura.",
+    "status": "Disponível",
+    "vacinado": false,
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Miniature_Lop_-_Side_View.jpg?width=500"
+  },
+  {
+    "nome": "Amora",
+    "tipo": "Coelho",
+    "raca": "Angorá",
+    "idade": "3 anos",
+    "porte": "pequeno",
+    "descricao": "Pelagem longa, precisa de escovação.",
+    "status": "Adotado",
+    "vacinado": true,
+    "foto": "https://commons.wikimedia.org/wiki/Special:FilePath/Fluffy_white_bunny_rabbit.jpg?width=500"
+  }
+]
