@@ -1,0 +1,93 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6fb;
+    color: #1f2937;
+    padding: 40px 70px;
+}
+
+#main {
+    margin-bottom: 20px;
+}
+
+.card {
+    width: 100%;
+    background: white;
+    border: 1px solid #a6a6a6;
+    border-radius: 10px;
+}
+
+caption {
+    text-align: left;
+    font-weight: bold;
+    padding: 18px 16px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    font-weight: normal;
+}
+
+th.left {
+    text-align: left;
+}
+
+.gray {
+    background-color: #1F2937;
+    color: #f4f6fb;
+}
+
+td {
+    text-align: center;
+    padding: 12px;
+}
+
+tbody tr:nth-child(even) {
+    background: #f3f4f6;
+}
+
+.club {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-weight: bold;
+    text-align: left;
+}
+
+.club img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+.total {
+    font-weight: 800;
+    background: rgba(59, 130, 246, 0.08);
+}
+
+.top1 .pos {
+    border-left: 5px solid #d4a017;
+}
+
+.top2 .pos {
+    border-left: 5px solid #a8a8a8;
+}
+
+.top3 .pos {
+    border-left: 5px solid #b87333;
+}
+
+.note {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #6b7280;
+}

@@ -1,0 +1,67 @@
+{
+  "titulo": "Os maiores campeões do Brasil",
+  "atualizadoEm": "dezembro de 2026",
+  "observacao": "Títulos oficiais reconhecidos pela CBF e pela CONMEBOL até a temporada 2026. O Brasileirão inclui a Taça Brasil e o Robertão (unificação de 2010) e o título do Atlético-MG de 1937 (reconhecido em 2023).",
+  "times": [
+    {
+      "nome": "Atlético-MG", "sigla": "CAM", "cidade": "Belo Horizonte", "estado": "MG", "fundacao": 1908,
+      "cor": "#1f1f1f",
+      "emblema": "https://upload.wikimedia.org/wikipedia/commons/2/27/Clube_Atl%C3%A9tico_Mineiro_logo.svg",
+      "titulos": { "brasileirao": 3, "copaDoBrasil": 2, "libertadores": 1 }
+    },
+    {
+      "nome": "Corinthians", "sigla": "COR", "cidade": "São Paulo", "estado": "SP", "fundacao": 1910,
+      "cor": "#111111",
+      "emblema": "https://upload.wikimedia.org/wikipedia/pt/b/b4/Corinthians_simbolo.png",
+      "titulos": { "brasileirao": 7, "copaDoBrasil": 4, "libertadores": 1 }
+    },
+    {
+      "nome": "Cruzeiro", "sigla": "CRU", "cidade": "Belo Horizonte", "estado": "MG", "fundacao": 1921,
+      "cor": "#003da5",
+      "emblema": "https://upload.wikimedia.org/wikipedia/commons/9/90/Cruzeiro_Esporte_Clube_%28logo%29.svg",
+      "titulos": { "brasileirao": 4, "copaDoBrasil": 6, "libertadores": 2 }
+    },
+    {
+      "nome": "Flamengo", "sigla": "FLA", "cidade": "Rio de Janeiro", "estado": "RJ", "fundacao": 1895,
+      "cor": "#c8102e",
+      "emblema": "https://upload.wikimedia.org/wikipedia/commons/9/96/Clube_de_Regatas_do_Flamengo_logo.svg",
+      "titulos": { "brasileirao": 9, "copaDoBrasil": 5, "libertadores": 4 }
+    },
+    {
+      "nome": "Fluminense", "sigla": "FLU", "cidade": "Rio de Janeiro", "estado": "RJ", "fundacao": 1902,
+      "cor": "#7a0026",
+      "emblema": "https://upload.wikimedia.org/wikipedia/commons/1/12/Fluminense_Football_Club.svg",
+      "titulos": { "brasileirao": 4, "copaDoBrasil": 1, "libertadores": 1 }
+    },
+    {
+      "nome": "Grêmio", "sigla": "GRE", "cidade": "Porto Alegre", "estado": "RS", "fundacao": 1903,
+      "cor": "#0d80bf",
+      "emblema": "https://upload.wikimedia.org/wikipedia/commons/0/08/Gremio_logo.svg",
+      "titulos": { "brasileirao": 2, "copaDoBrasil": 5, "libertadores": 3 }
+    },
+    {
+      "nome": "Internacional", "sigla": "INT", "cidade": "Porto Alegre", "estado": "RS", "fundacao": 1909,
+      "cor": "#e30613",
+      "emblema": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Sport_Club_Internacional_logo.svg",
+      "titulos": { "brasileirao": 3, "copaDoBrasil": 1, "libertadores": 2 }
+    },
+    {
+      "nome": "Palmeiras", "sigla": "PAL", "cidade": "São Paulo", "estado": "SP", "fundacao": 1914,
+      "cor": "#006437",
+      "emblema": "https://upload.wikimedia.org/wikipedia/commons/6/68/Sociedade_Esportiva_Palmeiras_logo_%281_red_star%29.svg",
+      "titulos": { "brasileirao": 12, "copaDoBrasil": 5, "libertadores": 4 }
+    },
+    {
+      "nome": "Santos", "sigla": "SAN", "cidade": "Santos", "estado": "SP", "fundacao": 1912,
+      "cor": "#3a3a3a",
+      "emblema": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Santos_Futebol_Clube_logo_%28with_stars_and_crown%29.png",
+      "titulos": { "brasileirao": 8, "copaDoBrasil": 1, "libertadores": 3 }
+    },
+    {
+      "nome": "São Paulo", "sigla": "SAO", "cidade": "São Paulo", "estado": "SP", "fundacao": 1930,
+      "cor": "#d40000",
+      "emblema": "https://upload.wikimedia.org/wikipedia/commons/f/f4/S%C3%A3o_Paulo_Futebol_Clube_logo_%282022%29.svg",
+      "titulos": { "brasileirao": 6, "copaDoBrasil": 1, "libertadores": 3 }
+    }
+  ]
+}
