@@ -29,7 +29,7 @@ async function loadTeams() {
             row.innerHTML = `
                 <td class="pos">${index + 1}</td>
                 <td>
-                    <div class="club">
+                    <div class="clube">
                         <img src="${team.emblema}" alt="${team.nome}">
                         <span>${team.nome}</span>
                     </div>
