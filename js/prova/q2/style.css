@@ -1,0 +1,89 @@
+*{padding: 0; margin: 0; box-sizing: border-box;}
+
+body{
+    font-family: Arial, sans-serif;
+    display: flex;
+    background-color: #E8F5EE;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.login{
+    max-width: 300px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 25px rgb(131, 131, 131);
+    border-top: 3px solid #00995D;
+}
+
+.login img{
+    width: 80px;
+    height: 80px;
+    border: 1.3px solid #00995D;
+    border-radius: 100%;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+.text{
+    color: #00995D;
+    font-weight: 500;
+    font-size: 13px;
+}
+
+#acesso{
+    font-size: 20px;
+    padding: 0;
+    text-align: center
+}
+
+input{
+    background-color: #E8F0FE;
+    border: 0.1px solid #b4c5bd;
+    border-radius: 40px;
+    padding: 6px;
+    min-width: 100%;
+    outline: none;
+}
+
+input:focus{
+    background-color: #d6dbe8;
+    box-shadow: 0 0 0 1px #00995D;
+}
+
+button{
+    background-color: #00995D;
+    border: 0;
+    color: white;
+    margin: 15px 0 0;
+    border-radius: 40px;
+    padding: 6px;
+    min-width: 100%;
+    outline: none;
+}
+
+button:hover{
+    background-color: #0c764c;
+}
+
+#message {
+    margin-top: 12px;
+    font-size: 11px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 40px;
+    padding: 2px 0;
+}
+
+#message.ok {
+    color: #00995D;
+    background-color: #d8ffe8;
+    border: 1px solid #00995D;
+}
+#message.error { 
+    color: #c0392b;
+    background-color: #ffdddd;
+    border: 1px solid #c0392b;
+}

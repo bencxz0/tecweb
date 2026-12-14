@@ -1,0 +1,29 @@
+*{margin: 0; padding: 0; box-sizing: border-box;}
+
+body{overflow: scroll; background-color: #E8F5EE; justify-content: center; padding: 20px;}
+
+.container {
+    min-width: 570px;
+    max-width: 570px;
+    margin: 0 auto;
+    padding: 0 20px;
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    border-left: 6px solid #006B3F;
+}
+
+.title{color: #006B3F; font-weight: 600; font-size: 25px; padding: 12px 0 0}
+
+#listaAlunos{display:flex; gap: 21px; flex-wrap: wrap;padding: 12px 0;}
+
+.card {
+    min-width: 160px;
+    max-width: 160px;
+    padding: 7px 15px;
+    background-color: #CCE8DC;
+    border-radius: 7px;
+    border-bottom: 2.5px solid #006B3F;
+    font-size: smaller;
+}
+
+.nome{color: #006B3F; font-weight: 600; padding: 0 0 4px; font-size: medium;}

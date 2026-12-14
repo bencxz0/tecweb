@@ -1,0 +1,32 @@
+[
+    {
+        "nome":"Ana Silva",
+        "ano":"1",
+        "nota":"8.5"
+    },
+    {
+        "nome":"João Santos",
+        "ano":"6",
+        "nota":"7.8"
+    },
+    {
+        "nome":"Maria Souza",
+        "ano":"8",
+        "nota":"7.8"
+    },
+    {
+        "nome":"Boo",
+        "ano":"2",
+        "nota":"0"
+    },
+    {
+        "nome":"Bibi",
+        "ano":"100",
+        "nota":"10000"
+    },
+    {
+        "nome":"Yan",
+        "ano":"3",
+        "nota":"6.7"
+    }
+]
